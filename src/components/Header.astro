@@ -1,0 +1,74 @@
+---
+import { Image } from "astro:assets"
+import Logo from "../images/logo.webp"
+---
+
+<header class="bg-medical-linen/95 backdrop-blur-sm sticky top-0 z-50 shadow-sm">
+    <nav class="container mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-5">
+        <div class="flex justify-between items-center">
+            
+            <!-- Logo -->
+            <a href="/" class="shrink-0 z-10">
+                <!-- Using the provided logo file -->
+                <Image class="h-9 w-auto" 
+                     src={Logo} 
+                     alt="Tibanana Logo" 
+                     onerror="this.style.display='none'; const el = document.createElement('div'); el.className='font-poppins font-bold text-2xl text-midnight-navy'; el.innerText='Tibanana'; this.parentNode.insertBefore(el, this);">
+            </a>
+            
+            <!-- Desktop Nav Links -->
+            <div class="hidden md:flex items-center space-x-8 z-10">
+                <a href="/methodology" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">Our Methodology</a>
+                <a href="/case-studies" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">Case Studies</a>
+                <a href="/about-us" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">About Us</a>
+                <a href="/assessment" 
+                   class="bg-strategic-yellow text-midnight-navy font-poppins font-bold py-2 px-6 rounded-lg shadow-md transform hover:scale-105 transition-all duration-300 ease-in-out">
+                   Book Assessment
+                </a>
+            </div>
+            
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden z-10">
+                <button id="mobile-menu-button" class="text-midnight-navy focus:outline-none">
+                    <svg id="menu-icon" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                    </svg>
+                    <svg id="close-icon" class="h-6 w-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Mobile Menu (Hidden by default) -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+        <div class="pt-2 pb-4 space-y-1">
+            <a href="/methodology" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">Our Methodology</a>
+            <a href="/case-studies" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">Case Studies</a>
+            <a href="/about-us" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">About Us</a>
+            <a href="/assessment" class="block mx-4 my-2 text-center bg-strategic-yellow text-midnight-navy font-poppins font-bold py-2 px-6 rounded-lg shadow-md">
+               Book Assessment
+            </a>
+        </div>
+    </div>
+</header>
+
+<script>
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+
+    function closeMobileMenu() {
+        mobileMenu?.classList.add('hidden');
+        menuIcon?.classList.remove('hidden');
+        closeIcon?.classList.add('hidden');
+    }
+
+    mobileMenuButton?.addEventListener('click', () => {
+        mobileMenu?.classList.toggle('hidden');
+        menuIcon?.classList.toggle('hidden');
+        closeIcon?.classList.toggle('hidden');
+    });
+</script>

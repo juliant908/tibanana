@@ -1,0 +1,278 @@
+{
+ "common": {
+  "title": "Tibanana - Patient Generation Engines for Medical Authorities",
+  "nav": {
+   "methodology": "Our Methodology",
+   "caseStudies": "Case Studies",
+   "aboutUs": "About Us",
+   "bookAssessment": "Book Assessment"
+  },
+  "footer": {
+   "tagline": "\"Stop doing marketing. Let's build your growth engine.\"",
+   "methodology": "Methodology",
+   "phase1": "Phase 1: The Blueprint",
+   "phase2": "Phase 2: Authority Platform",
+   "phase3": "Phase 3: Patient Pipeline",
+   "phase4": "Phase 4: 24/7 Receptionist",
+   "company": "Company",
+   "aboutUs": "About Us",
+   "caseStudies": "Case Studies",
+   "blog": "Blog",
+   "contact": "Contact",
+   "getInTouch": "Get in Touch",
+   "email": "hola@tibanana.com",
+   "location": "Medellín, Colombia",
+   "copyright": "© 2025 Tibanana. Todos los derechos reservados.",
+   "linkedin": "LinkedIn",
+   "instagram": "Instagram"
+  },
+  "cta": {
+   "bookMyFreeAssessment": "Book My Free Assessment",
+   "letsArchitectGrowth": "Let's architect your growth.",
+   "ctaBody": "Book a free, 30-minute assessment. We will analyze your current digital presence and provide you with 3 actionable insights you can use immediately to reduce chaos and attract more patients."
+  },
+  "witty": {
+   "peelingBanana": "\"Working with TIBANANA is as simple as peeling a banana.\"",
+   "whatsAppBananas": "\"Managing your practice via WhatsApp? That's bananas.\""
+  },
+  "seeDetails": "See Details",
+  "seeDetailsInvestment": "See Details & Investment"
+ },
+ "homepage": {
+  "hero": {
+   "headline": "Your medical expertise is priceless. Your patient generation should be automatic.",
+   "subheadline": "Stop trading your time for \"likes\" and manual WhatsApp bookings. Tibanana architects the integrated digital engine that builds your authority and books high-value patients for you.",
+   "primaryCta": "Book Your Free Patient-Generation Assessment",
+   "secondaryCta": "...or see how we helped Dr. Lopez"
+  },
+  "problem": {
+   "title": "Is your \"digital marketing\" just organized chaos?",
+   "body1": "If you're like most specialist doctors, you're a brilliant medical authority... and a frazzled business owner. Your \"digital presence\" is a tangled mess of:",
+   "listItem1": "An Instagram that gets \"likes\" but no booked consultations.",
+   "listItem2": "A WhatsApp that blows up with price inquiries that go nowhere.",
+   "listItem3": "An outdated website that doesn't build trust or represent the quality of your practice.",
+   "body2": "You know you're losing patients to clinics that look more professional, even if their expertise isn't as good as yours."
+  },
+  "solution": {
+   "title": "Stop Marketing. Start Engineering Growth.",
+   "tagline": "\"Let's build your growth engine.\"",
+   "body1": "You don't need more marketing. You need a system.",
+   "body2": "Tibanana is not a typical agency. We are a technical partner that builds a single, automated Patient Generation Engine for medical authorities. We transform your chaos into an orderly system that does the work for you, letting you focus on your patients.",
+   "cta": "See Our 4-Phase Methodology"
+  },
+  "methodology": {
+   "title": "Our 4-Phase \"Patient Engine\" Process",
+   "subheadline": "We don't sell services. We build a system. Your path from digital chaos to automated growth is a clear, 4-phase journey.",
+   "phase1Title": "Phase 1: The Blueprint",
+   "phase1Body": "We analyze your practice, audit your competition, and architect the custom plan for your Patient Generation Engine.",
+   "phase2Title": "Phase 2: The Authority Platform",
+   "phase2Body": "We build your \"digital clinic\"—a high-trust website designed to convert visitors into booked patients.",
+   "phase3Title": "Phase 3: The Patient Pipeline",
+   "phase3Body": "With the platform built, we turn on the faucet, driving a consistent flow of high-value patients via SEO, Content, and Ads.",
+   "phase4Title": "Phase 4: The 24/7 Receptionist",
+   "phase4Body": "We automate your booking, confirmations, and follow-ups, saving you 10+ hours a week."
+  },
+  "whyUs": {
+   "title": "We build your engine, not just the parts.",
+   "problemTitle": "The Problem:",
+   "problemBody": "Other agencies sell you a website. A freelancer sells you ads. Neither talks to the other.",
+   "solutionTitle": "The Tibanana Solution:",
+   "solutionBody": "We are full-stack engineers. We architect, build, and integrate the entire system. Your website speaks to your ads. Your ads speak to your CRM. Your CRM speaks to your calendar.",
+   "resultTitle": "The Result:",
+   "resultBody": "No more digital chaos. Just one, simple, powerful engine that generates patients."
+  },
+  "finalCta": {
+   "headline": "Let's architect your growth.",
+   "body": "Book a free, 30-minute assessment. We will analyze your current digital presence and provide you with 3 actionable insights you can use immediately to reduce chaos and attract more patients.",
+   "cta": "Book My Free Assessment"
+  }
+ },
+ "methodologyPage": {
+  "hero": {
+   "title": "The Tibanana Process",
+   "subheadline": "From digital chaos to a fully automated Patient Generation Engine."
+  },
+  "phase1": {
+   "title": "The Blueprint",
+   "subtitle": "Digital Strategy",
+   "whatItIs": "What it is:",
+   "body": "A deep-dive audit of your current practice, patient journey, and competition. The deliverable is the \"Patient Generation Blueprint.\"",
+   "hook": "\"It all starts with a plan. Before we build anything, we architect the solution. This is the single most valuable step to ending the chaos.\""
+  },
+  "phase2": {
+   "title": "The Authority Platform",
+   "subtitle": "Web Development",
+   "whatItIs": "What it is:",
+   "body": "The design and development of your website, built on the findings from the Blueprint.",
+   "hook": "\"Based on the Blueprint, we build your 'digital clinic.' This isn't just a website; it's an automated platform designed to build trust and convert visitors into patients.\""
+  },
+  "phase3": {
+   "title": "The Patient Pipeline",
+   "subtitle": "Digital Marketing",
+   "whatItIs": "What it is:",
+   "body": "Activating the patient flow through SEO, Content Marketing, and targeted Paid Ads.",
+   "hook": "\"Your platform is built. Now, we turn on the faucet. We activate the patient pipeline to drive a consistent flow of high-value leads directly to your new platform.\""
+  },
+  "phase4": {
+   "title": "The 24/7 Receptionist",
+   "subtitle": "Automation",
+   "whatItIs": "What it is:",
+   "body": "Integrating WhatsApp Business API, CRM, and automated calendars to handle booking and follow-ups.",
+   "hook": "\"Finally, we automate the system. We build the engine that books, confirms, and follows up with patients, so you can focus on being a doctor, not a receptionist.\""
+  },
+  "finalCta": {
+   "headline": "Ready to build your engine?",
+   "body": "Book a free, 30-minute assessment. We'll analyze your current digital presence and provide 3 actionable insights you can use immediately.",
+   "cta": "Book My Free Assessment"
+  }
+ },
+ "caseStudiesPage": {
+  "hero": {
+   "title": "Real Results for Medical Authorities",
+   "subheadline": "We build patient generation engines that get real-world results. See how we helped Dr. Lopez reclaim his time and scale his practice."
+  },
+  "study": {
+   "subtitle": "CASE STUDY: PLASTIC SURGEON",
+   "title": "Dr. Lopez: From Frazzled to Full-Stack",
+   "challengeTitle": "The Challenge",
+   "challengeBody": "Dr. Lopez was a top-tier surgeon but his digital presence felt amateur. His team spent hours per day manually answering the same questions on WhatsApp, and his website didn't have a clear way to book.",
+   "challengeLi1": "Wasting 10-15 hours/week on WhatsApp",
+   "challengeLi2": "Losing leads to more \"professional\" looking clinics",
+   "challengeLi3": "No system to filter high-value patients",
+   "solutionTitle": "The Solution",
+   "solutionBody": "We engineered a complete Patient Generation Engine, starting with the Blueprint. We built a new Authority Platform, filtered leads with a \"Patient Pipeline,\" and automated 90% of bookings with the \"24/7 Receptionist.\"",
+   "solutionLi1": "New high-trust website",
+   "solutionLi2": "Automated WhatsApp & Calendar booking",
+   "solutionLi3": "Targeted ad funnels for high-value procedures",
+   "resultsTitle": "The Results",
+   "results1_stat": "+150%",
+   "results1_label": "High-Value Patient Bookings",
+   "results2_stat": "10+",
+   "results2_label": "Hours Saved Per Week",
+   "results3_stat": "3x",
+   "results3_label": "Increase in Consultation Requests",
+   "quote": "\"Tibanana didn't just build me a website. They built me a system. I finally feel like my digital presence reflects the quality of my practice. I'm focusing on surgery, not my inbox.\"",
+   "cite": "- Dr. Lopez, Plastic Surgeon"
+  },
+  "finalCta": {
+   "headline": "Want results like these?",
+   "body": "Book a free, 30-minute assessment. We'll show you the exact blueprint for your own Patient Generation Engine.",
+   "cta": "Book My Free Assessment"
+  }
+ },
+ "aboutPage": {
+  "hero": {
+   "title": "We're Engineers, Not \"Marketing Gurus.\"",
+   "subheadline": "Your medical practice is built on precision, expertise, and systems. Your digital partner should be, too."
+  },
+  "mission": {
+   "subtitle": "OUR MISSION",
+   "title": "To transform digital chaos into a single, automated Patient Generation Engine."
+  },
+  "philosophy": {
+   "subtitle": "OUR PHILOSOPHY",
+   "title": "\"Clinical Precision, Witty Energy\"",
+   "body1": "We are not a typical agency. We are a technical partner. We don't sell \"likes\" or \"followers.\" We architect, build, and integrate full-stack systems.",
+   "body2": "Your website must talk to your ads. Your ads must talk to your CRM. Your CRM must talk to your calendar. If the parts don't work as one engine, you just have more chaos. We're here to build the engine."
+  },
+  "team": {
+   "title": "Meet the Architects",
+   "subheadline": "We're a team of engineers, strategists, and automation experts passionate about building systems that create growth.",
+   "member1_name": "Founder Name",
+   "member1_role": "CEO & Lead Architect",
+   "member2_name": "Founder Name",
+   "member2_role": "Head of Automation",
+   "member3_name": "Founder Name",
+   "member3_role": "Lead Digital Strategist"
+  },
+  "finalCta": {
+   "headline": "Let's architect your growth.",
+   "body": "Book a free, 30-minute assessment. We will analyze your current digital presence and provide you with 3 actionable insights.",
+   "cta": "Book My Free Assessment"
+  }
+ },
+ "serviceBlueprintPage": {
+  "subtitle": "PHASE 1",
+  "title": "The Blueprint",
+  "subheadline": "A powerful platform is useless without a plan. Our Blueprint is the mandatory first step to engineering growth and ending the chaos for good.",
+  "includedTitle": "What's Included",
+  "includedBody": "The Blueprint is a comprehensive strategic document that becomes the master plan for your entire digital engine. We audit every aspect of your practice and deliver a clear path forward.",
+  "deliverables": [
+   "Deep-Dive Practice Audit (2-hour session)",
+   "Patient Journey & Funnel Mapping",
+   "Competitor Analysis & Market Positioning",
+   "Brand Voice & Messaging Guide",
+   "Technical Architecture Plan (Website, CRM, Automation)",
+   "Content Strategy & 12-Month Editorial Calendar",
+   "The Final \"Patient Generation Blueprint\" PDF"
+  ],
+  "investmentTitle": "Your Investment",
+  "investmentBody": "A one-time strategic fee to build the foundation for your entire system.",
+  "price": "$X,XXX",
+  "priceInterval": "/ one-time",
+  "cta": "Start with The Blueprint"
+ },
+ "servicePlatformPage": {
+  "subtitle": "PHASE 2",
+  "title": "The Authority Platform",
+  "subheadline": "While a powerful website is a critical foundation, its true power is unlocked when it's part of a complete Patient Generation Engine. Our platforms are built from day one to integrate seamlessly with your Patient Pipeline (Marketing) and 24/7 Receptionist (Automation).",
+  "includedTitle": "What's Included",
+  "includedBody": "This isn't just a \"website.\" It's your digital clinic, built on the strategy from your Blueprint. It's designed to build trust, establish authority, and convert visitors into booked patients.",
+  "deliverables": [
+   "Custom UI/UX Design (No templates)",
+   "Full-stack Development & CMS Integration",
+   "Medical-Grade Copywriting & SEO",
+   "Direct-Booking Calendar Integration",
+   "Patient Testimonial & Gallery Systems",
+   "Mobile-First, Fully-Responsive Build",
+   "\"Always-On\" Security & Maintenance"
+  ],
+  "investmentTitle": "Your Investment",
+  "investmentBody": "A one-time project fee to build your \"digital clinic.\" (Requires a completed Phase 1 Blueprint).",
+  "pricePrefix": "Starts at",
+  "price": "$X,XXX",
+  "cta": "Let's Build Your Platform"
+ },
+ "servicePipelinePage": {
+  "subtitle": "PHASE 3",
+  "title": "The Patient Pipeline",
+  "subheadline": "Your Authority Platform is built, but a clinic with no patients is just a building. The Patient Pipeline is the system that \"turns on the faucet\" and drives a consistent flow of high-value leads to your new platform.",
+  "includedTitle": "What's Included",
+  "includedBody": "We manage your multi-channel patient acquisition as a single, integrated system. Your ads, content, and SEO all work together, guided by the Blueprint, to attract the right patients.",
+  "deliverables": [
+   "Technical SEO & Local Search Management",
+   "Authoritative Content Marketing (Blog & Video)",
+   "Paid Ad Campaign Management (Google & Meta)",
+   "High-Value Procedure Funnel Creation",
+   "Monthly Performance Reporting & Strategy Calls",
+   "Lead Nurturing & Email Sequences"
+  ],
+  "investmentTitle": "Your Investment",
+  "investmentBody": "Monthly management retainers designed for consistent, long-term growth. (Requires a completed Platform).",
+  "pricePrefix": "Packages from",
+  "price": "$X,XXX",
+  "priceInterval": "/ month",
+  "cta": "Open The Pipeline"
+ },
+ "serviceAutomationPage": {
+  "subtitle": "PHASE 4",
+  "title": "The 24/7 Receptionist",
+  "subheadline": "Your engine is attracting patients. Now, we make it run itself. This phase automates your practice, filters out 'price shoppers,' and books high-value patients directly into your calendar, saving your team 10+ hours a week.",
+  "includedTitle": "What's Included",
+  "includedBody": "We integrate your platform and pipeline directly with your internal systems. This is where the \"engine\" truly becomes automated, letting you focus on being a doctor, not a receptionist.",
+  "deliverables": [
+   "WhatsApp Business API Integration",
+   "Automated FAQ & Triage Chatbot",
+   "CRM Integration (HubSpot, etc.)",
+   "Automated Booking & Confirmation Sequences",
+   "Post-Consultation Follow-up & Review Requests",
+   "Monthly System Optimization & Support"
+  ],
+  "investmentTitle": "Your Investment",
+  "investmentBody": "Monthly automation & support retainers to keep your engine running 24/7. (Requires a completed Pipeline).",
+  "pricePrefix": "Packages from",
+  "price": "$XXX",
+  "priceInterval": "/ month",
+  "cta": "Automate My Practice"
+ }
+}

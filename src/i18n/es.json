@@ -1,0 +1,278 @@
+{
+ "common": {
+  "title": "Tibanana - Motores de Generación de Pacientes para Autoridades Médicas",
+  "nav": {
+   "methodology": "Nuestra Metodología",
+   "caseStudies": "Casos de Éxito",
+   "aboutUs": "Quiénes Somos",
+   "bookAssessment": "Agendar Asesoría"
+  },
+  "footer": {
+   "tagline": "\"Deja de hacer marketing. Empieza a edificar tu crecimiento.\"",
+   "methodology": "Metodología",
+   "phase1": "Fase 1: El Blueprint",
+   "phase2": "Fase 2: Plataforma de Autoridad",
+   "phase3": "Fase 3: Pipeline de Pacientes",
+   "phase4": "Fase 4: Recepcionista 24/7",
+   "company": "Compañía",
+   "aboutUs": "Quiénes Somos",
+   "caseStudies": "Casos de Éxito",
+   "blog": "Blog",
+   "contact": "Contacto",
+   "getInTouch": "Ponte en Contacto",
+   "email": "hola@tibanana.com",
+   "location": "Medellín, Colombia",
+   "copyright": "© 2025 Tibanana. Todos los derechos reservados.",
+   "linkedin": "LinkedIn",
+   "instagram": "Instagram"
+  },
+  "cta": {
+   "bookMyFreeAssessment": "Agendar Mi Asesoría Gratuita",
+   "letsArchitectGrowth": "Arquitectemos tu crecimiento.",
+   "ctaBody": "Agenda una asesoría gratuita de 30 minutos. Analizaremos tu presencia digital actual y te daremos 3 insights accionables que puedes usar inmediatamente para reducir el caos y atraer más pacientes."
+  },
+  "witty": {
+   "peelingBanana": "\"Manejar tu consultorio con Tibanana es tan fácil como pelar una banana.\"",
+   "whatsAppBananas": "\"¿Manejando tu consultorio por WhatsApp? Es una locura.\""
+  },
+  "seeDetails": "Ver Detalles",
+  "seeDetailsInvestment": "Ver Detalles e Inversión"
+ },
+ "homepage": {
+  "hero": {
+   "headline": "Tu experticia médica no tiene precio. Tu generación de pacientes debería ser automática.",
+   "subheadline": "Deja de cambiar tu tiempo por \"likes\" y agendamientos manuales por WhatsApp. Tibanana diseña el motor digital integrado que construye tu autoridad y agenda pacientes de alto valor por ti.",
+   "primaryCta": "Agenda tu Asesoría Gratuita de Generación de Pacientes",
+   "secondaryCta": "...o mira cómo ayudamos al Dr. López"
+  },
+  "problem": {
+   "title": "¿Es tu \"marketing digital\" solo un caos organizado?",
+   "body1": "Si eres como la mayoría de los doctores especialistas, eres una autoridad médica brillante... y el dueño de un negocio agotado. Tu \"presencia digital\" es un desorden enredado de:",
+   "listItem1": "Un Instagram que recibe \"likes\" pero no consultas agendadas.",
+   "listItem2": "Un WhatsApp que explota con preguntas de precios que no van a ningún lado.",
+   "listItem3": "Un sitio web obsoleto que no genera confianza ni representa la calidad de tu práctica.",
+   "body2": "Sabes que estás perdiendo pacientes frente a clínicas que se ven más profesionales, incluso si su experticia no es tan buena como la tuya."
+  },
+  "solution": {
+   "title": "Deja de Hacer Marketing. Empieza a Edificar Crecimiento.",
+   "tagline": "\"Deja de hacer marketing. Empieza a edificar tu crecimiento.\"",
+   "body1": "No necesitas más marketing. Necesitas un sistema.",
+   "body2": "Tibanana no es una agencia típica. Somos un socio técnico que construye un único Motor de Generación de Pacientes automatizado para autoridades médicas. Transformamos tu caos en un sistema ordenado que hace el trabajo por ti, permitiéndote enfocarte en tus pacientes.",
+   "cta": "Conoce Nuestra Metodología de 4 Fases"
+  },
+  "methodology": {
+   "title": "Nuestro Proceso de 4 Fases \"Motor de Pacientes\"",
+   "subheadline": "No vendemos servicios. Construimos un sistema. Tu camino del caos digital al crecimiento automatizado es un viaje claro de 4 fases.",
+   "phase1Title": "Fase 1: El Blueprint",
+   "phase1Body": "Analizamos tu práctica, auditamos tu competencia y diseñamos el plan personalizado para tu Motor de Generación de Pacientes.",
+   "phase2Title": "Fase 2: La Plataforma de Autoridad",
+   "phase2Body": "Construimos tu \"clínica digital\": un sitio web de alta confianza diseñado para convertir visitantes en pacientes agendados.",
+   "phase3Title": "Fase 3: El Pipeline de Pacientes",
+   "phase3Body": "Con la plataforma construida, abrimos el grifo, atrayendo un flujo constante de pacientes de alto valor vía SEO, Contenido y Anuncios.",
+   "phase4Title": "Fase 4: El Recepcionista 24/7",
+   "phase4Body": "Automatizamos tu agendamiento, confirmaciones y seguimientos, ahorrándote 10+ horas a la semana."
+  },
+  "whyUs": {
+   "title": "Construimos tu motor, no solo las partes.",
+   "problemTitle": "El Problema:",
+   "problemBody": "Otras agencias te venden un sitio web. Un freelancer te vende anuncios. Ninguno habla con el otro.",
+   "solutionTitle": "La Solución Tibanana:",
+   "solutionBody": "Somos ingenieros full-stack. Diseñamos, construimos e integramos el sistema completo. Tu sitio web habla con tus anuncios. Tus anuncios hablan con tu CRM. Tu CRM habla con tu calendario.",
+   "resultTitle": "El Resultado:",
+   "resultBody": "No más caos digital. Solo un motor simple y poderoso que genera pacientes."
+  },
+  "finalCta": {
+   "headline": "Arquitectemos tu crecimiento.",
+   "body": "Agenda una asesoría gratuita de 30 minutos. Analizaremos tu presencia digital actual y te daremos 3 insights accionables que puedes usar inmediatamente para reducir el caos y atraer más pacientes.",
+   "cta": "Agendar Mi Asesoría Gratuita"
+  }
+ },
+ "methodologyPage": {
+  "hero": {
+   "title": "El Proceso Tibanana",
+   "subheadline": "Del caos digital a un Motor de Generación de Pacientes totalmente automatizado."
+  },
+  "phase1": {
+   "title": "El Blueprint",
+   "subtitle": "Estrategia Digital",
+   "whatItIs": "Qué es:",
+   "body": "Una auditoría profunda de tu práctica actual, el viaje del paciente y tu competencia. El entregable es el \"Blueprint de Generación de Pacientes\".",
+   "hook": "\"Todo comienza con un plan. Antes de construir cualquier cosa, diseñamos la solución. Este es el paso más valioso para acabar con el caos.\""
+  },
+  "phase2": {
+   "title": "La Plataforma de Autoridad",
+   "subtitle": "Desarrollo Web",
+   "whatItIs": "Qué es:",
+   "body": "El diseño y desarrollo de tu sitio web, construido sobre los hallazgos del Blueprint.",
+   "hook": "\"Basados en el Blueprint, construimos tu 'clínica digital'. No es solo un sitio web; es una plataforma automatizada diseñada para generar confianza y convertir visitantes en pacientes.\""
+  },
+  "phase3": {
+   "title": "El Pipeline de Pacientes",
+   "subtitle": "Marketing Digital",
+   "whatItIs": "Qué es:",
+   "body": "Activando el flujo de pacientes a través de SEO, Marketing de Contenidos y Anuncios Pagados estratégicos.",
+   "hook": "\"Tu plataforma está construida. Ahora, abrimos el grifo. Activamos el pipeline de pacientes para atraer un flujo constante de prospectos de alto valor directamente a tu nueva plataforma.\""
+  },
+  "phase4": {
+   "title": "El Recepcionista 24/7",
+   "subtitle": "Automatización",
+   "whatItIs": "Qué es:",
+   "body": "Integrando la API de WhatsApp Business, un CRM y calendarios automatizados para manejar el agendamiento y los seguimientos.",
+   "hook": "\"Finalmente, automatizamos el sistema. Construimos el motor que agenda, confirma y sigue a los pacientes, para que puedas enfocarte en ser doctora, no recepcionista.\""
+  },
+  "finalCta": {
+   "headline": "¿Listo para construir tu motor?",
+   "body": "Agenda una asesoría gratuita de 30 minutos. Analizaremos tu presencia digital actual y te daremos 3 insights accionables que puedes usar inmediatamente.",
+   "cta": "Agendar Mi Asesoría Gratuita"
+  }
+ },
+ "caseStudiesPage": {
+  "hero": {
+   "title": "Resultados Reales para Autoridades Médicas",
+   "subheadline": "Construimos motores de generación de pacientes que obtienen resultados reales. Mira cómo ayudamos al Dr. López a reclamar su tiempo y escalar su práctica."
+  },
+  "study": {
+   "subtitle": "CASO DE ÉXITO: CIRUJANO PLÁSTICO",
+   "title": "Dr. López: De Agotado a Full-Stack",
+   "challengeTitle": "El Desafío",
+   "challengeBody": "El Dr. López era un cirujano de primer nivel, pero su presencia digital se sentía amateur. Su equipo pasaba horas al día respondiendo manualmente las mismas preguntas en WhatsApp, y su sitio web no tenía una forma clara de agendar.",
+   "challengeLi1": "Perdiendo 10-15 horas/semana en WhatsApp",
+   "challengeLi2": "Perdiendo prospectos ante clínicas con aspecto \"más profesional\"",
+   "challengeLi3": "Sin sistema para filtrar pacientes de alto valor",
+   "solutionTitle": "La Solución",
+   "solutionBody": "Diseñamos un Motor de Generación de Pacientes completo, comenzando con el Blueprint. Construimos una nueva Plataforma de Autoridad, filtramos prospectos con un \"Pipeline de Pacientes\" y automatizamos el 90% de las reservas con el \"Recepcionista 24/7\".",
+   "solutionLi1": "Nuevo sitio web de alta confianza",
+   "solutionLi2": "Agendamiento automatizado por WhatsApp y Calendario",
+   "solutionLi3": "Funnels de anuncios para procedimientos de alto valor",
+   "resultsTitle": "Los Resultados",
+   "results1_stat": "+150%",
+   "results1_label": "Agendamientos de Pacientes de Alto Valor",
+   "results2_stat": "10+",
+   "results2_label": "Horas Ahorradas por Semana",
+   "results3_stat": "3x",
+   "results3_label": "Aumento en Solicitudes de Consulta",
+   "quote": "\"Tibanana no solo me construyó un sitio web. Me construyeron un sistema. Finalmente siento que mi presencia digital refleja la calidad de mi práctica. Me estoy enfocando en la cirugía, no en mi bandeja de entrada.\"",
+   "cite": "- Dr. López, Cirujano Plástico"
+  },
+  "finalCta": {
+   "headline": "¿Quieres resultados como estos?",
+   "body": "Agenda una asesoría gratuita de 30 minutos. Te mostraremos el blueprint exacto para tu propio Motor de Generación de Pacientes.",
+   "cta": "Agendar Mi Asesoría Gratuita"
+  }
+ },
+ "aboutPage": {
+  "hero": {
+   "title": "Somos Ingenieros, No \"Gurús de Marketing.\"",
+   "subheadline": "Tu práctica médica se basa en precisión, experticia y sistemas. Tu socio digital también debería."
+  },
+  "mission": {
+   "subtitle": "NUESTRA MISIÓN",
+   "title": "Transformar el caos digital en un único Motor de Generación de Pacientes automatizado."
+  },
+  "philosophy": {
+   "subtitle": "NUESTRA FILOSOFÍA",
+   "title": "\"Precisión Clínica, Energía Ocurrente\"",
+   "body1": "No somos una agencia típica. Somos un socio técnico. No vendemos \"likes\" o \"seguidores\". Diseñamos, construimos e integramos sistemas full-stack.",
+   "body2": "Tu sitio web debe hablar con tus anuncios. Tus anuncios deben hablar con tu CRM. Tu CRM debe hablar con tu calendario. Si las partes no funcionan como un solo motor, solo tienes más caos. Estamos aquí para construir el motor."
+  },
+  "team": {
+   "title": "Conoce a los Arquitectos",
+   "subheadline": "Somos un equipo de ingenieros, estrategas y expertos en automatización apasionados por construir sistemas que generan crecimiento.",
+   "member1_name": "Nombre Fundador",
+   "member1_role": "CEO & Arquitecto Principal",
+   "member2_name": "Nombre Fundador",
+   "member2_role": "Director de Automatización",
+   "member3_name": "Nombre Fundador",
+   "member3_role": "Estratega Digital Principal"
+  },
+  "finalCta": {
+   "headline": "Arquitectemos tu crecimiento.",
+   "body": "Agenda una asesoría gratuita de 30 minutos. Analizaremos tu presencia digital actual y te daremos 3 insights accionables.",
+   "cta": "Agendar Mi Asesoría Gratuita"
+  }
+ },
+ "serviceBlueprintPage": {
+  "subtitle": "FASE 1",
+  "title": "El Blueprint",
+  "subheadline": "Una plataforma poderosa es inútil sin un plan. Nuestro Blueprint es el primer paso obligatorio para diseñar crecimiento y acabar con el caos para siempre.",
+  "includedTitle": "Qué Incluye",
+  "includedBody": "El Blueprint es un documento estratégico integral que se convierte en el plan maestro para todo tu motor digital. Auditamos cada aspecto de tu práctica y entregamos un camino claro a seguir.",
+  "deliverables": [
+   "Auditoría Profunda de la Práctica (sesión de 2 horas)",
+   "Mapeo del Viaje del Paciente y Funnel",
+   "Análisis de Competencia y Posicionamiento de Mercado",
+   "Guía de Voz y Mensajería de Marca",
+   "Plan de Arquitectura Técnica (Web, CRM, Automatización)",
+   "Estrategia de Contenido y Calendario Editorial de 12 Meses",
+   "El PDF final \"Blueprint de Generación de Pacientes\""
+  ],
+  "investmentTitle": "Tu Inversión",
+  "investmentBody": "Una tarifa estratégica única para construir la fundación de todo tu sistema.",
+  "price": "$X.XXX",
+  "priceInterval": "/ pago único",
+  "cta": "Comenzar con El Blueprint"
+ },
+ "servicePlatformPage": {
+  "subtitle": "FASE 2",
+  "title": "La Plataforma de Autoridad",
+  "subheadline": "Si bien un sitio web poderoso es un pilar crítico, su verdadero poder se desbloquea cuando es parte de un Motor de Generación de Pacientes completo. Nuestras plataformas se construyen desde el día uno para integrarse perfectamente con tu Pipeline de Pacientes (Marketing) y tu Recepcionista 24/7 (Automatización).",
+  "includedTitle": "Qué Incluye",
+  "includedBody": "Esto no es solo un \"sitio web\". Es tu clínica digital, construida sobre la estrategia de tu Blueprint. Está diseñada para generar confianza, establecer autoridad y convertir visitantes en pacientes agendados.",
+  "deliverables": [
+   "Diseño UI/UX Personalizado (Sin plantillas)",
+   "Desarrollo Full-Stack e Integración CMS",
+   "Copywriting de Grado Médico y SEO",
+   "Integración Directa de Calendario para Agendamiento",
+   "Sistemas de Testimonios y Galería de Pacientes",
+   "Construcción Mobile-First y Totalmente Responsiva",
+   "Seguridad y Mantenimiento \"Always-On\""
+  ],
+  "investmentTitle": "Tu Inversión",
+  "investmentBody": "Una tarifa de proyecto única para construir tu \"clínica digital\". (Requiere un Blueprint de Fase 1 completado).",
+  "pricePrefix": "Desde",
+  "price": "$X.XXX",
+  "cta": "Construyamos Tu Plataforma"
+ },
+ "servicePipelinePage": {
+  "subtitle": "FASE 3",
+  "title": "El Pipeline de Pacientes",
+  "subheadline": "Tu Plataforma de Autoridad está construida, pero una clínica sin pacientes es solo un edificio. El Pipeline de Pacientes es el sistema que \"abre el grifo\" y atrae un flujo constante de prospectos de alto valor a tu nueva plataforma.",
+  "includedTitle": "Qué Incluye",
+  "includedBody": "Gestionamos tu adquisición de pacientes multicanal como un sistema único e integrado. Tus anuncios, contenido y SEO trabajan juntos, guiados por el Blueprint, para atraer a los pacientes correctos.",
+  "deliverables": [
+   "Gestión de SEO Técnico y Búsqueda Local",
+   "Marketing de Contenidos de Autoridad (Blog y Video)",
+   "Gestión de Campañas Pagadas (Google y Meta)",
+   "Creación de Funnels para Procedimientos de Alto Valor",
+   "Reportes Mensuales de Rendimiento y Llamadas de Estrategia",
+   "Nutrición de Leads y Secuencias de Email"
+  ],
+  "investmentTitle": "Tu Inversión",
+  "investmentBody": "Retainers de gestión mensual diseñados para un crecimiento constante a largo plazo. (Requiere una Plataforma completada).",
+  "pricePrefix": "Paquetes desde",
+  "price": "$X.XXX",
+  "priceInterval": "/ mes",
+  "cta": "Abrir El Pipeline"
+ },
+ "serviceAutomationPage": {
+  "subtitle": "FASE 4",
+  "title": "El Recepcionista 24/7",
+  "subheadline": "Tu motor está atrayendo pacientes. Ahora, lo hacemos funcionar solo. Esta fase automatiza tu práctica, filtra a los 'cazadores de precios' y agenda pacientes de alto valor directamente en tu calendario, ahorrándole a tu equipo 10+ horas a la semana.",
+  "includedTitle": "Qué Incluye",
+  "includedBody": "Integramos tu plataforma y pipeline directamente con tus sistemas internos. Aquí es donde el \"motor\" se vuelve verdaderamente automatizado, permitiéndote enfocarte en ser doctora, no recepcionista.",
+  "deliverables": [
+   "Integración de API de WhatsApp Business",
+   "Chatbot Automatizado de FAQ y Triage",
+   "Integración con CRM (HubSpot, etc.)",
+   "Secuencias Automatizadas de Agendamiento y Confirmación",
+   "Seguimiento Post-Consulta y Solicitud de Reseñas",
+   "Optimización y Soporte Mensual del Sistema"
+  ],
+  "investmentTitle": "Tu Inversión",
+  "investmentBody": "Retainers mensuales de automatización y soporte para mantener tu motor funcionando 24/7. (Requiere un Pipeline completado).",
+  "pricePrefix": "Paquetes desde",
+  "price": "$XXX",
+  "priceInterval": "/ mes",
+  "cta": "Automatizar Mi Práctica"
+ }
+}
