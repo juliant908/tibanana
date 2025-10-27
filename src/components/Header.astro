@@ -18,12 +18,12 @@ import Logo from "../images/logo.webp"
             
             <!-- Desktop Nav Links -->
             <div class="hidden md:flex items-center space-x-8 z-10">
-                <a href="/methodology" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">Our Methodology</a>
-                <a href="/case-studies" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">Case Studies</a>
-                <a href="/about-us" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">About Us</a>
+                <a href="/methodology" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">Nuestra Metodología</a>
+                <a href="/case-studies" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">Casos de Éxito</a>
+                <a href="/about-us" class="nav-link font-poppins font-semibold text-midnight-navy hover:text-strategic-yellow transition-all duration-300 ease-in-out">Quiénes Somos</a>
                 <a href="/assessment" 
                    class="bg-strategic-yellow text-midnight-navy font-poppins font-bold py-2 px-6 rounded-lg shadow-md transform hover:scale-105 transition-all duration-300 ease-in-out">
-                   Book Assessment
+                   Agendar Asesoría
                 </a>
             </div>
             
@@ -44,11 +44,11 @@ import Logo from "../images/logo.webp"
     <!-- Mobile Menu (Hidden by default) -->
     <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
         <div class="pt-2 pb-4 space-y-1">
-            <a href="/methodology" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">Our Methodology</a>
-            <a href="/case-studies" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">Case Studies</a>
-            <a href="/about-us" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">About Us</a>
+            <a href="/methodology" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">Nuestra Metodología</a>
+            <a href="/case-studies" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">Casos de Éxito</a>
+            <a href="/about-us" class="block pl-4 pr-4 py-2 font-poppins font-semibold text-midnight-navy hover:bg-medical-linen">Quiénes Somos</a>
             <a href="/assessment" class="block mx-4 my-2 text-center bg-strategic-yellow text-midnight-navy font-poppins font-bold py-2 px-6 rounded-lg shadow-md">
-               Book Assessment
+               Agendar Asesoría
             </a>
         </div>
     </div>
@@ -70,5 +70,12 @@ import Logo from "../images/logo.webp"
         mobileMenu?.classList.toggle('hidden');
         menuIcon?.classList.toggle('hidden');
         closeIcon?.classList.toggle('hidden');
+    });
+
+    const langSwitcher = document.getElementById('lang-switcher');
+    const langSwitcherMenu = langSwitcher?.querySelector('div');
+
+    langSwitcher?.addEventListener('click', () => {
+        langSwitcherMenu?.classList.toggle('hidden');
     });
 </script>
