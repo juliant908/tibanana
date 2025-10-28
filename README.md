@@ -1,29 +1,44 @@
-# Astro Starter Kit: Minimal
+# Tibanana Website
 
-```sh
-npm create astro@latest -- --template minimal
-```
+This is the official website for Tibanana, a service that provides patient generation engines for medical authorities.
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+## 🚀 Project Overview
 
-## 🚀 Project Structure
+This project is built with [Astro](https://astro.build/) and styled with [Tailwind CSS](https://tailwindcss.com/). It is a static website with internationalization (i18n) support for English and Spanish.
+
+## Project Structure
 
 Inside of your Astro project, you'll see the following folders and files:
 
 ```text
 /
 ├── public/
+│   └── favicon.png
+│   └── favicon-dark.png
 ├── src/
-│   └── pages/
-│       └── index.astro
+│   ├── components/
+│   │   ├── en/
+│   │   └── ...
+│   ├── i18n/
+│   │   ├── es.json
+│   │   └── en.json
+│   ├── layouts/
+│   │   └── Layout.astro
+│   ├── pages/
+│   │   ├── en/
+│   │   └── ...
+│   └── styles/
+│       └── global.css
+├── astro.config.mjs
 └── package.json
 ```
 
-Astro looks for `.astro` or `.md` files in the `src/pages/` directory. Each page is exposed as a route based on its file name.
-
-There's nothing special about `src/components/`, but that's where we like to put any Astro/React/Vue/Svelte/Preact components.
-
-Any static assets, like images, can be placed in the `public/` directory.
+- **`public/`**: Contains static assets like the favicon.
+- **`src/components/`**: Contains all the Astro components used in the project. The `en/` subdirectory contains the Spanish versions of the components.
+- **`src/i18n/`**: Contains the JSON files for internationalization.
+- **`src/layouts/`**: Contains the main layout for the pages.
+- **`src/pages/`**: Contains the pages of the website. The `en/` subdirectory contains the Spanish versions of the pages.
+- **`src/styles/`**: Contains the global CSS file.
 
 ## 🧞 Commands
 
@@ -35,8 +50,6 @@ All commands are run from the root of the project, from a terminal:
 | `npm run dev`             | Starts local dev server at `localhost:4321`      |
 | `npm run build`           | Build your production site to `./dist/`          |
 | `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
 
 ## 👀 Want to learn more?
 
